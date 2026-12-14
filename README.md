@@ -13,6 +13,15 @@ Blog personal de viatges fet amb HTML. Hi comparteixo escapades, rutes i racons 
 
 ## Estructura
 
+    peninsular-blog/
+    ├── index.html
+    ├── about.html
+    ├── posts.html
+    ├── contact.html
+    ├── login.html
+    ├── register.html
+    └── images/
+
 ## Autor
 
 Gerard Pérez, estudiant de Sistemes Microinformàtics i Xarxes.
